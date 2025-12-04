@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orders - Digital Dhobi</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Orders - Digital Dhobi</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="orders.html">Orders</a></li>
+		<li><a href="register.html">register</a></li>
+                <li><a href="join-as-rider.html">Join as Rider</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="track-order">
+            <h2>Track Your Order</h2>
+            <form id="trackOrderForm">
+                <label for="orderNumber">Order Number:</label>
+                <input type="text" id="orderNumber" name="orderNumber" required>
+                <button type="submit">Track Order</button>
+            </form>
+            <div id="orderStatus"></div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 Digital Dhobi. All rights reserved.</p>
+    </footer>
+    <script src="scripts.js"></script>
+</body>
+</html>

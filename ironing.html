@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Dhobi</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Digital Dhobi</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="orders.html">Orders</a></li>
+		<li><a href="register.html">register</a></li>
+                <li><a href="join-as-rider.html">Join as Rider</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+
+<div class="service-content">
+    <h2>Ironing</h2>
+    <p>Our ironing service ensures your clothes are wrinkle-free and perfectly pressed.</p>
+    <form id="ironingForm">
+        <label for="quantity">Number of Items:</label>
+        <input type="number" id="quantity" name="quantity" required>
+        
+        <label for="deliveryTime">Estimated Time of Delivery:</label>
+        <select id="deliveryTime" name="deliveryTime" required>
+            <option value="24hrs">24 Hours</option>
+            <option value="48hrs">48 Hours</option>
+            <option value="72hrs">72 Hours</option>
+        </select>
+        
+        <label for="location">Location:</label>
+        <input type="text" id="location" name="location" required>
+        
+        <button type="submit">Place Order</button>
+    </form>
+</div>
+</main>
+    <footer>
+        <p>&copy; 2024 Digital Dhobi. All rights reserved.</p>
+    </footer>
+    <script src="scripts.js"></script>
+</body>
+</html>

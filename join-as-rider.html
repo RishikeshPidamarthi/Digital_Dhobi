@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join as Rider - Digital Dhobi</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Join as Rider - Digital Dhobi</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="orders.html">Orders</a></li>
+		<li><a href="register.html">register</a></li>
+                <li><a href="join-as-rider.html">Join as Rider</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="join-rider">
+            <h2>Become a Rider</h2>
+            <form id="riderForm">
+                <label for="riderName">Name:</label>
+                <input type="text" id="riderName" name="riderName" required>
+                
+                <label for="riderEmail">Email:</label>
+                <input type="email" id="riderEmail" name="riderEmail" required>
+                
+                <label for="riderAadhar">Aadhar Card Number:</label>
+                <input type="text" id="riderAadhar" name="riderAadhar" required>
+                
+                <label for="riderBike">Do you have a bike?</label>
+                <select id="riderBike" name="riderBike" required>
+                    <option value="yes">Yes</option>
+                    <option value="no">No</option>
+                </select>
+                
+                <button type="submit">Register</button>
+            </form>
+            <p>Note: Riders earn 30 rupees per pickup and delivery regardless of weight or number of clothes. Price may vary from the distance with a minimum of 30 rupees.</p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 Digital Dhobi. All rights reserved.</p>
+    </footer>
+    <script src="scripts.js"></script>
+</body>
+</html>
